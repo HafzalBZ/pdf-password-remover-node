@@ -1,0 +1,11 @@
+{
+  "name": "pdf-password-remover-node",
+  "version": "0.1.0",
+  "author": "HafzalBZ",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js", "worker.js", "vendor", "src", "Dockerfile.wasm"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
